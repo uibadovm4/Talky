@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1797672504386,
+      "tag": "0000_tiresome_luminals",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1797672720949,
+      "tag": "0001_ordinary_kabuki",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1797672985256,
+      "tag": "0002_tricky_betty_ross",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1797675612545,
+      "tag": "0003_dear_the_twelve",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1797676649584,
+      "tag": "0004_long_paladin",
+      "breakpoints": true
+    }
+  ]
+}
